@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
+<?xml version="1.0" encoding="utf-8"?>
 <part xml:id="part-linear-models" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Linear Models</title>
 
-  <!-- <introduction>
+  <!--<introduction>
     <p> Text before the first section. </p>
-  </introduction> -->
+  </introduction>-->
 
   <!-- include sections -->
   <chapter xml:id="ch-math-models" xmlns:xi="http://www.w3.org/2001/XInclude">

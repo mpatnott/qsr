@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
   <!-- we first include a file which contains the docinfo element: -->
   <xi:include href="./docinfo.ptx" />
 
-  <book xml:id="my-great-book">
+  <book xml:id="qsr-workbook">
     <title>Quantitative Skills and Reasoning</title>
     <subtitle>Activity Workbook</subtitle>
 
@@ -13,16 +12,12 @@
 
     <!-- Include chapters -->
     <xi:include href="./ch-linear-models.ptx" />
-    <!-- <xi:include href="./ch-linear-models-prep.ptx"/> -->
     <xi:include href="./ch-exponential-models.ptx" />
-    <!-- <xi:include href="./ch-exponential-models-prep.ptx" />
-    <xi:include href="./ch-other-models.ptx" />
-    <xi:include href="./ch-other-models-prep.ptx" /> -->
     <xi:include href="./ch-power-models.ptx" />
 
 
     <!-- Include backmatter -->
-    <xi:include href="./backmatter.ptx" />
+    <!--<xi:include href="./backmatter.ptx" />-->
 
   </book>
 </pretext>

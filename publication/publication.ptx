@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 
 <!-- This is the publication file for a newly generated PreTeXt book.     -->
 <!-- By changing the values of attributes here, you can change how        -->
@@ -69,7 +69,7 @@
     <!-- links the html version of asymptote graphics.    -->
     <asymptote links="no" />
     <!-- Set @formatted to "no" to remove formatting on worksheets: -->
-    <worksheets formatted="yes" />
+    <!-- <worksheets formatted="yes" /> -->
   </latex>
 
   <html>
@@ -96,7 +96,6 @@
       exercise-inline="yes"
       exercise-divisional="no"
       exercise-worksheet="no"
-      exercise-readingquestion="no"
     />
     <!-- See also                                              -->
     <!-- https://pretextbook.org/doc/guide/html/online-style.html -->
