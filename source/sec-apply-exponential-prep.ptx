@@ -3,7 +3,53 @@
 <section xml:id="sec-apply-exponential-prep" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Applications of Exponential Models Prep Activities</title>
 
-  <page>
+    <investigation xml:id="pa-identify-model-parts">
+        <introduction>
+            <p>
+                The amount of money in an account over time can be modeled by the equation
+                <me>
+                    A(t) = 1500(1.0425)^t 
+                </me>
+                where <m>A(t)</m> is the amount of money in the account after <m>t</m> years after it was opened.
+            </p>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    How much money was initially put into the account when it was opened? How do you know?
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    What is the change factor for the amount in the account each year?
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    What is the percent change fo the amount of money in the account each year?
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    How much money will be in the account in 2 years?
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Use logarithms to help you figure out how long it will take for there to be $2000 in the account.
+                </p>
+            </statement>
+        </task>
+    </investigation>
+
     <investigation xml:id="pa-consecutive-markdowns">
         <introduction>
             <p>
@@ -40,7 +86,75 @@
         </task>
     </investigation>
 
-    <investigation xml:id="pa-car-depreciation-exploration">
+    <investigation xml:id="pa-build-model-data">
+        <introduction>
+            <p>
+                Sarah bought a 1-year old used car a few years ago, and she has been tracking its value. 
+            </p>
+            <table>
+                <title>Value of Sarah's Car</title>
+                <tabular>
+                    <row header ="yes" bottom = "minor">
+                        <cell>Value ($)</cell>
+                        <cell halign="center">Years Since Purchase</cell>
+                    </row>
+                    <row>
+                        <cell halign="center">21,400</cell>
+                        <cell halign="center">0</cell>
+                    </row>
+                    <row>
+                        <cell halign="center">18,190</cell>
+                        <cell halign="center">1</cell>
+                    </row>
+                    <row>
+                        <cell halign="center">15,461.50</cell>
+                        <cell halign="center">2</cell>
+                    </row>
+                    <row>
+                        <cell halign="center">13,142.28</cell>
+                        <cell halign="center">3</cell>
+                    </row>
+                </tabular>
+            </table>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    How much did Sarah pay for the car?
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    What is the annual change factor in the car's value? That is, what is the change factor between year 0 and year 1, year 1 and year 2, etc.?
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    What is the annual percent change in the car's value?
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Build an exponential model for <m>V(t)</m>, the value of the car <m>t</m> years after Sarah purchased it.
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    When will the car be worth $10,000? (Use logs!)
+                </p>
+            </statement>
+        </task>
+    </investigation>
+
+    <!--<investigation xml:id="pa-car-depreciation-exploration">
         <introduction>
             <p>
                 Cars lose value over time. This is called <term>depreciation</term>. Let's use information from <url href="https://www.carfax.com/blog/car-depreciation">carfax.com</url> to analyze the change in the value of a brand new Subaru Crosstrek over time. Suppose the Crosstrek was purchased for $26,796.
@@ -109,7 +223,7 @@
                 </statement>
             </task>
         </task>
-    </investigation>
+    </investigation>-->
 
     <investigation xml:id="pa-prep-exp-applications-confidence">
         <p>
@@ -128,5 +242,4 @@
             </tabular>
         </table>
     </investigation>
-  </page>
 </section>

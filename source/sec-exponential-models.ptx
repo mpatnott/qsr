@@ -3,317 +3,326 @@
 <section xml:id="sec-exponential-models" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Building Exponential Models Activities</title>
 
-  <page>
-    <activity xml:id="a-exp-or-not" workspace="0.75in">
-        <statement>
-            <p>
-                We have seen that when a quantity increases or decreases by the same amount for each additional unit of the input variable, the value of the output variable can be modeled as a linear model. That is, linear models have a constant average rate of change. For example, think of getting a $500 raise every year; in this case, the average rate of change is $500/year.
-            </p>
-            <p>
-                When a quantity increases or decreases by the same percentage for each additional unit of the input variable, the value of the output variable can be modeled as an <term>exponential model</term>. Exponential models have a constant percent change and a constant change factor. For example, think of getting a 3% raise every year; in this case, the constant change factor is 1.03.
-            </p>
-            <p>
-                Determine which of the data sets below have a linear model, which have an exponential model, and which have neither.
-            </p>
-            <sidebyside>
-                <table>
-                    <title>Data Set 1</title>
-                    <tabular halign="center" top="minor" bottom = "minor" right="minor" left="minor">
-                        <row header="yes">
-                            <cell>Input</cell>
-                            <cell>Output</cell>
-                        </row>
-                        <row>
-                            <cell>-2</cell>
-                            <cell>4000</cell>
-                        </row>
-                        <row>
-                            <cell>-1</cell>
-                            <cell>5000</cell>
-                        </row>
-                        <row>
-                            <cell>0</cell>
-                            <cell>6250</cell>
-                        </row>
-                        <row>
-                            <cell>1</cell>
-                            <cell>7812.5</cell>
-                        </row>
-                        <row>
-                            <cell>2</cell>
-                            <cell>9765.6</cell>
-                        </row>
-                    </tabular>
-                </table>
-                <table>
-                    <title>Data Set 2</title>
-                    <tabular halign="center" top="minor" bottom = "minor" right="minor" left="minor">
-                        <row header="yes">
-                            <cell>Input</cell>
-                            <cell>Output</cell>
-                        </row>
-                        <row>
-                            <cell>0</cell>
-                            <cell>3000</cell>
-                        </row>
-                        <row>
-                            <cell>1</cell>
-                            <cell>2850</cell>
-                        </row>
-                        <row>
-                            <cell>2</cell>
-                            <cell>2700</cell>
-                        </row>
-                        <row>
-                            <cell>3</cell>
-                            <cell>2550</cell>
-                        </row>
-                        <row>
-                            <cell>4</cell>
-                            <cell>2400</cell>
-                        </row>
-                    </tabular>
-                </table>
-                <table>
-                    <title>Data Set 3</title>
-                    <tabular halign="center" top="minor" bottom = "minor" right="minor" left="minor">
-                        <row header="yes">
-                            <cell>Input</cell>
-                            <cell>Output</cell>
-                        </row>
-                        <row>
-                            <cell>0</cell>
-                            <cell>5000</cell>
-                        </row>
-                        <row>
-                            <cell>1</cell>
-                            <cell>3000</cell>
-                        </row>
-                        <row>
-                            <cell>2</cell>
-                            <cell>1800</cell>
-                        </row>
-                        <row>
-                            <cell>3</cell>
-                            <cell>1080</cell>
-                        </row>
-                        <row>
-                            <cell>4</cell>
-                            <cell>648</cell>
-                        </row>
-                    </tabular>
-                </table>
-                <table>
-                    <title>Data Set 4</title>
-                    <tabular halign="center" top="minor" bottom = "minor" right="minor" left="minor">
-                        <row header="yes">
-                            <cell>Input</cell>
-                            <cell>Output</cell>
-                        </row>
-                        <row>
-                            <cell>-2</cell>
-                            <cell>2100</cell>
-                        </row>
-                        <row>
-                            <cell>-1</cell>
-                            <cell>2600</cell>
-                        </row>
-                        <row>
-                            <cell>0</cell>
-                            <cell>2900</cell>
-                        </row>
-                        <row>
-                            <cell>1</cell>
-                            <cell>3000</cell>
-                        </row>
-                        <row>
-                            <cell>2</cell>
-                            <cell>2900</cell>
-                        </row>
-                    </tabular>
-                </table>
-            </sidebyside>
-        </statement>
-    </activity>
+<activity xml:id="a-exp-or-not" workspace="0.75in">
+    <statement>
+        <p>
+            We have seen that when a quantity increases or decreases by the same amount for each additional unit of the input variable, the value of the output variable can be modeled as a linear model. That is, linear models have a constant average rate of change. For example, think of getting a $500 raise every year; in this case, the average rate of change is $500/year.
+        </p>
+        <p>
+            When a quantity increases or decreases by the same percentage for each additional unit of the input variable, the value of the output variable can be modeled as an <term>exponential model</term>. Exponential models have a constant percent change and a constant change factor. For example, think of getting a 3% raise every year; in this case, the constant change factor is 1.03.
+        </p>
+        <p>
+            Determine which of the data sets below have a linear model, which have an exponential model, and which have neither.
+        </p>
+        <sidebyside>
+            <table>
+                <title>Data Set 1</title>
+                <tabular halign="center" top="minor" bottom = "minor" right="minor" left="minor">
+                    <row header="yes">
+                        <cell>Input</cell>
+                        <cell>Output</cell>
+                    </row>
+                    <row>
+                        <cell>-2</cell>
+                        <cell>4000</cell>
+                    </row>
+                    <row>
+                        <cell>-1</cell>
+                        <cell>5000</cell>
+                    </row>
+                    <row>
+                        <cell>0</cell>
+                        <cell>6250</cell>
+                    </row>
+                    <row>
+                        <cell>1</cell>
+                        <cell>7812.5</cell>
+                    </row>
+                    <row>
+                        <cell>2</cell>
+                        <cell>9765.6</cell>
+                    </row>
+                </tabular>
+            </table>
+            <table>
+                <title>Data Set 2</title>
+                <tabular halign="center" top="minor" bottom = "minor" right="minor" left="minor">
+                    <row header="yes">
+                        <cell>Input</cell>
+                        <cell>Output</cell>
+                    </row>
+                    <row>
+                        <cell>0</cell>
+                        <cell>3000</cell>
+                    </row>
+                    <row>
+                        <cell>1</cell>
+                        <cell>2850</cell>
+                    </row>
+                    <row>
+                        <cell>2</cell>
+                        <cell>2700</cell>
+                    </row>
+                    <row>
+                        <cell>3</cell>
+                        <cell>2550</cell>
+                    </row>
+                    <row>
+                        <cell>4</cell>
+                        <cell>2400</cell>
+                    </row>
+                </tabular>
+            </table>
+            <table>
+                <title>Data Set 3</title>
+                <tabular halign="center" top="minor" bottom = "minor" right="minor" left="minor">
+                    <row header="yes">
+                        <cell>Input</cell>
+                        <cell>Output</cell>
+                    </row>
+                    <row>
+                        <cell>0</cell>
+                        <cell>5000</cell>
+                    </row>
+                    <row>
+                        <cell>1</cell>
+                        <cell>3000</cell>
+                    </row>
+                    <row>
+                        <cell>2</cell>
+                        <cell>1800</cell>
+                    </row>
+                    <row>
+                        <cell>3</cell>
+                        <cell>1080</cell>
+                    </row>
+                    <row>
+                        <cell>4</cell>
+                        <cell>648</cell>
+                    </row>
+                </tabular>
+            </table>
+            <table>
+                <title>Data Set 4</title>
+                <tabular halign="center" top="minor" bottom = "minor" right="minor" left="minor">
+                    <row header="yes">
+                        <cell>Input</cell>
+                        <cell>Output</cell>
+                    </row>
+                    <row>
+                        <cell>-2</cell>
+                        <cell>2100</cell>
+                    </row>
+                    <row>
+                        <cell>-1</cell>
+                        <cell>2600</cell>
+                    </row>
+                    <row>
+                        <cell>0</cell>
+                        <cell>2900</cell>
+                    </row>
+                    <row>
+                        <cell>1</cell>
+                        <cell>3000</cell>
+                    </row>
+                    <row>
+                        <cell>2</cell>
+                        <cell>2900</cell>
+                    </row>
+                </tabular>
+            </table>
+        </sidebyside>
+    </statement>
+</activity>
 
-    <activity xml:id="a-create-exp-model">
+<activity xml:id="a-create-exp-model">
+    <statement>
+        <p>
+            Fill in the empty cells to create a table of values that has an exponential model.
+        </p>
+        <table>
+        <title>My Exponential Model</title>
+        <tabular row-headers = "yes" top="minor" bottom="minor" right="minor" left="minor">
+            <row>
+                <cell>Input</cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+            </row>
+            <row>
+                <cell>Output</cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+            </row>
+        </tabular>
+    </table>
+    <p>
+        Carefully explain in words how you know that your table has an exponential model. Your explanation should use percent changes and/or change factors, not a formula.
+    </p>
+    </statement>
+</activity>
+
+<activity xml:id="a-create-non-exp-model">
+    <statement>
+        <p>
+            Fill in the empty cells to create a table of values that does NOT have an exponential model.
+        </p>
+        <table>
+        <title>My Non-Exponential Model</title>
+        <tabular row-headers = "yes" top="minor" bottom="minor" right="minor" left="minor">
+            <row>
+                <cell>Input</cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+            </row>
+            <row>
+                <cell>Output</cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+                <cell><m>\hspace{3em}</m></cell>
+            </row>
+        </tabular>
+    </table>
+    <p>
+        Carefully explain in words how you know that your table doesn't have an exponential model. Your explanation should use percent changes and/or change factors, not a formula.
+    </p>
+    </statement>        
+</activity>
+
+<activity xml:id="a-population-models">
+    <introduction>
+        <!--<p>
+            We looked at the populations of three small towns in <xref ref="sec-exponential-models-prep"/>. All three towns had a population of 5500 in 2010, but their populations were changing in different ways:
+            <ul>
+                <li>Indiana: Increasing by 2.5% each year</li>
+                <li>Ohio: Decreasing by 2.5% each year</li>
+                <li>Michigan: Decreasing by 150 people each year</li>
+            </ul>
+        </p>-->
+        <p>
+        Let's look at the populations of three small towns. All three towns had a population of 5500 in 2010, but their populations changed in different ways after that:
+        <ul>
+            <li>Indiana: Increasing by 2.5% each year</li>
+            <li>Ohio: Decreasing by 2.5% each year</li>
+            <li>Michigan: Decreasing by 150 people each year</li>
+        </ul>
+        </p>
+    </introduction>
+    <task workspace="0.5in">
         <statement>
             <p>
-                Fill in the empty cells to create a table of values that has an exponential model.
+                Determine which town's population has a linear model. Explain how you know, and find a formula for the population <m>P(t)</m> of that town <m>t</m> years after 2010.
+            </p>
+        </statement>
+    </task>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+                The populations of the other two towns have an exponential model. Explain how we know this from the verbal description of the change in the towns' populations and find the change factors.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <!--<p>
+                In <xref ref="sec-exponential-models-prep"/>, you found the populations of all three towns in 2011, 2012, 2013, and 2020. Plot the populations of all three towns on the graph below. What do you notice?
+            </p>-->
+            <p>
+                Find the populations of all three towns in 2011, 2012, 2013, and 2020 and plot them on the graph below. What do you notice?
+            </p>
+            <figure xml:id="fig-town-pops">
+                <caption>Populations of Three Small Towns</caption>
+                <image xml:id="graph-town-pops" width="35%">
+                    <description>
+                        <p>
+                            Blank axes. The horizontal axis is labeled with the years between 0 and 10. The vertical axis goes from 3900 to 7100.
+                        </p>
+                    </description>
+                    <shortdescription>Blank axes.</shortdescription>
+                    <latex-image>
+                        \begin{tikzpicture}
+                            \begin{axis}[grid = both, axis lines = center,
+                                            xmin = -0.5, xmax = 10.5, xlabel = {Years since 2010},
+                                            ymin = 3900, ymax = 7100, ylabel = {Population}]
+                            \end{axis}
+                        \end{tikzpicture}
+                    </latex-image>
+                </image>
+            </figure>
+        </statement>
+    </task>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+                The town in Indiana's population is increasing by 2.5% each year, so the change factor is 1.025. The table below shows computations for finding the population in 2011, 2012, and 2013.
             </p>
             <table>
-            <title>My Exponential Model</title>
-            <tabular row-headers = "yes" top="minor" bottom="minor" right="minor" left="minor">
-                <row>
-                    <cell>Input</cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                </row>
-                <row>
-                    <cell>Output</cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                </row>
-            </tabular>
-        </table>
-        <p>
-            Carefully explain in words how you know that your table has an exponential model. Your explanation should use percent changes and/or change factors, not a formula.
-        </p>
+                <title>Indiana Town Population</title>
+                <tabular halign="center" top="minor" bottom="minor" right="minor" left="minor">
+                    <row header = "yes">
+                        <cell>Year</cell>
+                        <cell>Population</cell>
+                    </row>
+                    <row>
+                        <cell>2010</cell>
+                        <cell>5500</cell>
+                    </row>
+                    <row>
+                        <cell>2011</cell>
+                        <cell><m>5500 \times 1.025</m></cell>
+                    </row>
+                    <row>
+                        <cell>2012</cell>
+                        <cell><m>(5500 \times 1.025) \times 1.025</m></cell>
+                    </row>
+                    <row>
+                        <cell>2013</cell>
+                        <cell><m>((5500 \times 1.025) \times 1.025) \times 1.025</m></cell>
+                    </row>
+                </tabular>
+            </table>
+            Rewrite the computations for 2012 and 2013 using exponents instead of repeated multiplication.
         </statement>
-    </activity>
-
-    <activity xml:id="a-create-non-exp-model">
+    </task>
+    <task>
         <statement>
             <p>
-                Fill in the empty cells to create a table of values that does NOT have an exponential model.
+                Write the computation for the Indiana town's population in 2020 using exponents.
             </p>
-            <table>
-            <title>My Non-Exponential Model</title>
-            <tabular row-headers = "yes" top="minor" bottom="minor" right="minor" left="minor">
-                <row>
-                    <cell>Input</cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                </row>
-                <row>
-                    <cell>Output</cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                    <cell><m>\hspace{3em}</m></cell>
-                </row>
-            </tabular>
-        </table>
-        <p>
-            Carefully explain in words how you know that your table doesn't have an exponential model. Your explanation should use percent changes and/or change factors, not a formula.
-        </p>
-        </statement>        
-    </activity>
-
-    <activity xml:id="a-population-models">
-        <introduction>
+        </statement>
+    </task>
+    <task>
+        <statement>
             <p>
-                We looked at the populations of three small towns in <xref ref="sec-exponential-models-prep"/>. All three towns had a population of 5500 in 2010, but their populations were changing in different ways:
-                <ul>
-                    <li>Indiana: Increasing by 2.5% each year</li>
-                    <li>Ohio: Decreasing by 2.5% each year</li>
-                    <li>Michigan: Decreasing by 150 people each year</li>
-                </ul>
+                Write the computation for the Indiana town's population <m>t</m> years after 2010 using exponents.
             </p>
-        </introduction>
-        <task workspace="0.5in">
-            <statement>
-                <p>
-                    Determine which town's population has a linear model. Explain how you know, and find a formula for the population <m>P(t)</m> of this town <m>t</m> years after 2010.
-                </p>
-            </statement>
-        </task>
-        <task workspace="0.5in">
-            <statement>
-                <p>
-                    The populations of the other two towns have an exponential model. Explain how we know this from the verbal description of the change in the towns' populations and find the change factors.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    In <xref ref="sec-exponential-models-prep"/>, you found the populations of all three towns in 2011, 2012, 2013, and 2020. Plot the populations of all three towns on the graph below. What do you notice?
-                </p>
-                <figure xml:id="fig-town-pops">
-                    <caption>Populations of Three Small Towns</caption>
-                    <image xml:id="graph-town-pops" width="35%">
-                        <description>
-                            <p>
-                                Blank axes. The horizontal axis is labeled with the years between 0 and 10. The vertical axis goes from 3900 to 7100.
-                            </p>
-                        </description>
-                        <shortdescription>Blank axes.</shortdescription>
-                        <latex-image>
-                            \begin{tikzpicture}
-                                \begin{axis}[grid = both, axis lines = center,
-                                                xmin = -0.5, xmax = 10.5, xlabel = {Years since 2010},
-                                                ymin = 3900, ymax = 7100, ylabel = {Population}]
-                                \end{axis}
-                            \end{tikzpicture}
-                        </latex-image>
-                    </image>
-                </figure>
-            </statement>
-        </task>
-        <task workspace="0.5in">
-            <statement>
-                <p>
-                    The town in Indiana's population is increasing by 2.5% each year, so the change factor is 1.025. The table below shows computations for finding the population in 2011, 2012, and 2013.
-                </p>
-                <table>
-                    <title>Indiana Town Population</title>
-                    <tabular halign="center" top="minor" bottom="minor" right="minor" left="minor">
-                        <row header = "yes">
-                            <cell>Year</cell>
-                            <cell>Population</cell>
-                        </row>
-                        <row>
-                            <cell>2010</cell>
-                            <cell>5500</cell>
-                        </row>
-                        <row>
-                            <cell>2011</cell>
-                            <cell><m>5500 \times 1.025</m></cell>
-                        </row>
-                        <row>
-                            <cell>2012</cell>
-                            <cell><m>(5500 \times 1.025) \times 1.025</m></cell>
-                        </row>
-                        <row>
-                            <cell>2013</cell>
-                            <cell><m>((5500 \times 1.025) \times 1.025) \times 1.025</m></cell>
-                        </row>
-                    </tabular>
-                </table>
-                Rewrite the computations for 2012 and 2013 using exponents instead of repeated multiplication.
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Write the computation for the Indiana town's population in 2020 using exponents.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Write the computation for the Indiana town's population <m>t</m> years after 2010 using exponents.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Your answer to the previous question is the formula for an exponential model for the Indiana town's population! Find a formula for an exponential model for the Ohio town's population.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Write a formula showing how to build an exponential using the change factor and the initial value.
-                </p>
-            </statement>
-        </task>
-    </activity>
-  </page>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Your answer to the previous question is the formula for an exponential model for the Indiana town's population! Find a formula for an exponential model for the Ohio town's population.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Write a formula showing how to build an exponential using the change factor and the initial value.
+            </p>
+        </statement>
+    </task>
+</activity>
 
   <page>
     <activity xml:id="a-tuition-increase">
