@@ -96,6 +96,11 @@
   </activity>
 
   <activity xml:id="a-notice-multiply-change-factor">
+    <introduction>
+        <p>
+            Multiplying by the change factor gives the new amount after a percent change. Let's check that this really works in a few examples.
+        </p>
+    </introduction>
     <task workspace="1in">
         <statement>
             <p>
@@ -113,13 +118,13 @@
     <task>
         <introduction>
             <p>
-                Mccoy bought a pair of earbuds in Denver for $79.99.
+                Mccoy bought a pair of earbuds in Denver for $79.99. 
             </p>
         </introduction>
         <task workspace="1in">
             <statement>
                 <p>
-                    Find the amount they paid after sales tax.
+                    Find the amount they paid after sales tax, using the city of Denver's 9.15% sales tax.
                 </p>
             </statement>
         </task>
@@ -142,7 +147,7 @@
 
   <p>
     In <xref ref="a-notice-multiply-change-factor"/>, you should have noticed that
-    <me>\text{New Value} = \text{Initial Value } \times \text{ Change Factor}</me>
+    <me>\text{New Value} = \text{Initial Value } \times \text{ Change Factor}</me> This relationship will be very important in our work on exponential models! 
   </p>
 
   <activity>
